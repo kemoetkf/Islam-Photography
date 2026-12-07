@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إسلام للتصوير الفوتوغرافي | Islam Photography — فساتين، فاشون، بورتريه ومناسبات</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Tajawal, Cormorant Garamond & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    // Editorial darkroom palette with warm stone, obsidian, and amber/champagne highlights
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Tajawal"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            darkroom: {
+              950: '#070709',
+              900: '#0e0f13',
+              850: '#161820',
+              800: '#1f222d',
+            },
+            amberlight: {
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#e59f24',
+              600: '#b87914',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #070709; }
+    ::-webkit-scrollbar-thumb { background: #272b38; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #e59f24; }
+
+    @keyframes frameReveal {
+      from { opacity: 0; transform: translateY(10px) scale(0.992); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .frame-reveal {
+      animation: frameReveal 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .work-card img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .work-card:hover img {
+      transform: scale(1.045);
+    }
+
+    .darkroom-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-darkroom-950 text-stone-100 font-sans antialiased selection:bg-amberlight-500 selection:text-darkroom-950">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP NAVIGATION BAR                                                 -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-darkroom-950/85 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-xl bg-darkroom-900 border border-amberlight-500/40 text-amberlight-400 flex items-center justify-center shadow-lg shadow-amberlight-500/10 group-hover:border-amberlight-400 transition">
+          <i class="fa-solid fa-camera-retro text-base"></i>
+        </span>
+        <div>
+          <span class="font-extrabold text-lg sm:text-xl text-stone-50 block leading-tight">
+            إسلام للتصوير الفوتوغرافي
+          </span>
+          <span class="font-serif italic text-xs sm:text-sm tracking-wide text-amberlight-400/95 block leading-none mt-0.5">
+            Islam Photography • Couture &amp; Creative Studio
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Section Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-stone-300">
+        <a href="#portfolio" class="hover:text-amberlight-400 transition">المعرض</a>
+        <a href="#genres" class="hover:text-amberlight-400 transition">التخصصات</a>
+        <a href="#packages" class="hover:text-amberlight-400 transition">الباقات والأسعار</a>
+        <a href="#booking" class="hover:text-amberlight-400 transition">احجز جلسة</a>
+      </nav>
+
+      <!-- Owner Mode Pill + Direct WhatsApp CTA -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="ownerActivePill"
+          type="button"
+          onclick="openOwnerEditor()"
+          class="hidden items-center gap-1.5 px-3 py-2 rounded-xl bg-amberlight-500/15 border border-amberlight-400/40 text-amberlight-300 font-mono text-[11px] font-semibold hover:bg-amberlight-500/25 transition"
+        >
+          <i class="fa-solid fa-sliders"></i>
+          <span class="hidden sm:inline">لوحة المالك</span>
+        </button>
+
+        <a
+          href="https://wa.me/201013968383"
+          target="_blank"
+          rel="noopener"
+          dir="ltr"
+          class="inline-flex items-center gap-2 bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 font-extrabold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl transition shadow-lg shadow-amberlight-500/15"
+        >
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>+20 101 396 8383</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SHOWCASE WITH BRIDAL COUTURE & EDITORIAL LIGHT                -->
+  <!-- ===================================================================== -->
+  <section class="relative min-h-[88vh] flex items-end border-b border-white/10 overflow-hidden">
+    <!-- Full-Bleed Bridal Couture & Editorial Photography Background -->
+    <img
+      src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=2000&q=85"
+      onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0e0f13/e59f24?text=Islam+Photography';"
+      alt="تصوير الفساتين والزفاف والكوتور بإضاءة إسلام الفوتوغرافية"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+    />
+    <!-- Obsidian Vignette & Warm Stone Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950 via-darkroom-950/65 to-darkroom-950/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-l from-darkroom-950/90 via-darkroom-950/50 to-transparent"></div>
+    <div class="absolute inset-0 darkroom-grain pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-24 pb-12 sm:pb-16">
+      <div class="grid lg:grid-cols-12 gap-8 items-end">
+        <div class="lg:col-span-8 space-y-6">
+          <!-- EXIF & Lighting Specs Strip -->
+          <div dir="ltr" class="flex flex-wrap items-center gap-2 font-mono text-[11px] sm:text-xs text-amberlight-300">
+            <span class="px-3 py-1 rounded-lg bg-darkroom-900/90 border border-amberlight-500/35 backdrop-blur-md">
+              <i class="fa-solid fa-aperture mr-1.5 text-amberlight-400"></i>50mm f/1.4
+            </span>
+            <span class="px-3 py-1 rounded-lg bg-darkroom-900/90 border border-amberlight-500/35 backdrop-blur-md">
+              1/400s • ISO 160
+            </span>
+            <span class="px-3 py-1 rounded-lg bg-darkroom-900/90 border border-white/15 text-stone-300 backdrop-blur-md">
+              Softbox Key + Warm Rim
+            </span>
+          </div>
+
+          <div class="space-y-3">
+            <p class="font-serif italic text-lg sm:text-xl tracking-wide text-amberlight-400">
+              Bridal Couture, Fashion Editorial &amp; Creative Portraits
+            </p>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black leading-[1.12] text-stone-50">
+              تفاصيل <span class="text-amberlight-400">الفساتين</span> والضوء في لقطة لا تُنسى
+            </h1>
+          </div>
+
+          <p class="text-stone-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            تصوير احترافي لفساتين الزفاف والكوتور، تفاصيل الدانتيل والذيل الطويل، جلسات الفاشون والإديتوريال، البورتريه الإبداعي، والمناسبات الخاصة برؤية فنية دقيقة وإضاءة مدروسة.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <button
+              type="button"
+              onclick="quickBookGenre('الفساتين والزفاف')"
+              class="inline-flex items-center gap-2.5 bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 font-extrabold text-sm px-6 py-3.5 rounded-xl transition shadow-xl shadow-amberlight-500/20"
+            >
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>احجز جلسة تصوير فساتين</span>
+            </button>
+            <a
+              href="#portfolio"
+              class="inline-flex items-center gap-2.5 bg-darkroom-900/85 hover:bg-darkroom-850 text-stone-100 font-bold text-sm px-6 py-3.5 rounded-xl border border-white/15 transition backdrop-blur-md"
+            >
+              <span>تصفح المعرض</span>
+              <i class="fa-solid fa-arrow-down text-xs text-amberlight-400"></i>
+            </a>
+          </div>
+
+          <!-- Quick Category Jump Buttons -->
+          <div class="pt-2 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold text-stone-400 ml-1">انتقل سريعاً:</span>
+            <button type="button" onclick="jumpToCategory('الفساتين والزفاف')" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-darkroom-900/90 hover:bg-amberlight-500/20 text-amberlight-300 border border-amberlight-400/30 transition">
+              الفساتين والزفاف والكوتور
+            </button>
+            <button type="button" onclick="jumpToCategory('فاشون وإديتوريال')" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-darkroom-900/90 hover:bg-amberlight-500/20 text-stone-200 hover:text-amberlight-300 border border-white/10 transition">
+              فاشون وإديتوريال
+            </button>
+            <button type="button" onclick="jumpToCategory('بورتريه وكرياتف')" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-darkroom-900/90 hover:bg-amberlight-500/20 text-stone-200 hover:text-amberlight-300 border border-white/10 transition">
+              بورتريه وكرياتف
+            </button>
+            <button type="button" onclick="jumpToCategory('مناسبات وجلسات')" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-darkroom-900/90 hover:bg-amberlight-500/20 text-stone-200 hover:text-amberlight-300 border border-white/10 transition">
+              مناسبات وجلسات
+            </button>
+          </div>
+        </div>
+
+        <!-- Editorial Note Card -->
+        <div class="lg:col-span-4">
+          <div class="bg-darkroom-900/90 backdrop-blur-xl border border-white/15 rounded-2xl p-5 sm:p-6 space-y-3 shadow-2xl">
+            <div class="flex items-center justify-between text-xs text-stone-400">
+              <span class="font-bold text-stone-200">رؤية الغرفة المظلمة</span>
+              <span class="text-emerald-400 font-bold">● متاح للحجز</span>
+            </div>
+            <p class="font-serif italic text-lg sm:text-xl text-stone-100 leading-relaxed">
+              “Every stitch of lace, every fold of silk, and every quiet glance deserves light that feels timeless rather than staged.”
+            </p>
+            <div class="pt-2.5 border-t border-white/10 flex items-center justify-between text-xs text-stone-400">
+              <span>استوديو ومواقع مفتوحة</span>
+              <span class="font-mono text-amberlight-400">ISLAM STUDIO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. FOUR CORE PHOTOGRAPHY GENRES OVERVIEW                              -->
+  <!-- ===================================================================== -->
+  <section id="genres" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-white/10 bg-darkroom-900/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="mb-10">
+        <span class="font-serif italic text-lg text-amberlight-400">Photography Disciplines</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-stone-50 mt-1">تخصصات التصوير</h2>
+        <p class="text-stone-400 text-sm sm:text-base mt-2 max-w-2xl">
+          نغطي مختلف مدارس التصوير الفوتوغرافي مع عناية خاصة بتصوير الفساتين وتفاصيل الأقمشة الفاخرة.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Genre 1: Bridal & Couture Dresses -->
+        <article class="relative rounded-2xl overflow-hidden border border-amberlight-400/35 bg-darkroom-900 group min-h-[270px] flex flex-col justify-end p-5 shadow-xl">
+          <img
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/0e0f13/e59f24?text=Bridal+Couture';"
+            alt="تصوير الفساتين والزفاف والكوتور"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover opacity-55 group-hover:scale-105 transition duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950 via-darkroom-950/65 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <span class="inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amberlight-500/20 text-amberlight-300 border border-amberlight-400/35">
+              الأكثر طلباً
+            </span>
+            <h3 class="text-xl font-extrabold text-stone-50">الفساتين والزفاف والكوتور</h3>
+            <p class="text-xs text-stone-300 leading-relaxed">
+              إبراز الدانتيل، التطريز، الذيل الطويل، ولحظات تجهيز العروس وبروفات الفساتين داخل الاستوديو أو في الهواء الطلق.
+            </p>
+            <button type="button" onclick="jumpToCategory('الفساتين والزفاف')" class="pt-1 inline-flex items-center gap-1.5 text-xs font-bold text-amberlight-400 hover:text-amberlight-300">
+              <span>مشاهدة صور الفساتين</span>
+              <i class="fa-solid fa-arrow-left text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Genre 2: Fashion & Editorial -->
+        <article class="relative rounded-2xl overflow-hidden border border-white/10 hover:border-amberlight-400/40 bg-darkroom-900 group min-h-[270px] flex flex-col justify-end p-5 shadow-xl transition">
+          <img
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/0e0f13/e59f24?text=Fashion+Editorial';"
+            alt="فاشون وإديتوريال"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950 via-darkroom-950/65 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <h3 class="text-xl font-extrabold text-stone-50">فاشون وإديتوريال</h3>
+            <p class="text-xs text-stone-300 leading-relaxed">
+              تصوير اللوك بوك، الأزياء، الستايلينج، وإضاءة الاستوديو المجلاتية للعلامات التجارية والمصممين.
+            </p>
+            <button type="button" onclick="jumpToCategory('فاشون وإديتوريال')" class="pt-1 inline-flex items-center gap-1.5 text-xs font-bold text-amberlight-400 hover:text-amberlight-300">
+              <span>مشاهدة أعمال الفاشون</span>
+              <i class="fa-solid fa-arrow-left text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Genre 3: Portraits & Creative -->
+        <article class="relative rounded-2xl overflow-hidden border border-white/10 hover:border-amberlight-400/40 bg-darkroom-900 group min-h-[270px] flex flex-col justify-end p-5 shadow-xl transition">
+          <img
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/0e0f13/e59f24?text=Portraits+Creative';"
+            alt="بورتريه وكرياتف"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950 via-darkroom-950/65 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <h3 class="text-xl font-extrabold text-stone-50">بورتريه وكرياتف</h3>
+            <p class="text-xs text-stone-300 leading-relaxed">
+              بورتريه شخصي وفني بإضاءة درامية، أفكار إبداعية، ومعالجة لونية سينمائية تعبر عن شخصيتك.
+            </p>
+            <button type="button" onclick="jumpToCategory('بورتريه وكرياتف')" class="pt-1 inline-flex items-center gap-1.5 text-xs font-bold text-amberlight-400 hover:text-amberlight-300">
+              <span>مشاهدة البورتريه</span>
+              <i class="fa-solid fa-arrow-left text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Genre 4: Events & Sessions -->
+        <article class="relative rounded-2xl overflow-hidden border border-white/10 hover:border-amberlight-400/40 bg-darkroom-900 group min-h-[270px] flex flex-col justify-end p-5 shadow-xl transition">
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x600/0e0f13/e59f24?text=Events+Sessions';"
+            alt="مناسبات وجلسات تصوير"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950 via-darkroom-950/65 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <h3 class="text-xl font-extrabold text-stone-50">مناسبات وجلسات تصوير</h3>
+            <p class="text-xs text-stone-300 leading-relaxed">
+              توثيق الخطوبة، التخرج، أعياد الميلاد، والجلسات الخاصة والبراندات بأسلوب طبيعي وأنيق.
+            </p>
+            <button type="button" onclick="jumpToCategory('مناسبات وجلسات')" class="pt-1 inline-flex items-center gap-1.5 text-xs font-bold text-amberlight-400 hover:text-amberlight-300">
+              <span>مشاهدة المناسبات</span>
+              <i class="fa-solid fa-arrow-left text-[11px]"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. INTERACTIVE PORTFOLIO GALLERY WITH FILTER TABS & LIGHTBOX         -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 border-b border-white/10">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-serif italic text-lg text-amberlight-400">Selected Frames &amp; Lighting Notes</span>
+          <h2 class="text-3xl sm:text-5xl font-black text-stone-50 mt-1">معرض الأعمال الفوتوغرافية</h2>
+          <p class="text-stone-400 text-sm sm:text-base mt-2 max-w-2xl">
+            اختر القسم لعرض الصور، واضغط على أي صورة لفتح عارض الشاشة الكاملة ومعرفة إعدادات الإضاءة والعدسة أو حجز جلسة مشابهة.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div id="filterTabs" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="الكل" class="filter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-amberlight-500 text-darkroom-950 transition">
+            الكل
+          </button>
+          <button type="button" data-filter="الفساتين والزفاف" class="filter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-darkroom-900 text-stone-300 border border-white/10 hover:border-amberlight-400/40 transition">
+            الفساتين والزفاف
+          </button>
+          <button type="button" data-filter="فاشون وإديتوريال" class="filter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-darkroom-900 text-stone-300 border border-white/10 hover:border-amberlight-400/40 transition">
+            فاشون وإديتوريال
+          </button>
+          <button type="button" data-filter="بورتريه وكرياتف" class="filter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-darkroom-900 text-stone-300 border border-white/10 hover:border-amberlight-400/40 transition">
+            بورتريه وكرياتف
+          </button>
+          <button type="button" data-filter="مناسبات وجلسات" class="filter-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-darkroom-900 text-stone-300 border border-white/10 hover:border-amberlight-400/40 transition">
+            مناسبات وجلسات
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. SESSION PACKAGES & DIRECT WHATSAPP BOOKING FORM                    -->
+  <!-- ===================================================================== -->
+  <section id="packages" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-darkroom-900/45 border-b border-white/10">
+    <div class="max-w-7xl mx-auto space-y-16">
+      <!-- Packages Header -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="font-serif italic text-lg text-amberlight-400">Curated Sessions &amp; Rates</span>
+          <h2 class="text-3xl sm:text-5xl font-black text-stone-50 mt-1">الباقات والأسعار</h2>
+          <p class="text-stone-400 text-sm sm:text-base mt-2 max-w-2xl">
+            باقات مصممة لتصوير الفساتين والكوتور، جلسات الفاشون، البورتريه، والمناسبات مع تسليم صور مختارة ومعدّلة بعناية.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onclick="openOwnerEditor()"
+          class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-darkroom-950 hover:bg-darkroom-850 border border-white/15 text-xs font-bold text-stone-300 hover:text-amberlight-400 transition"
+        >
+          <i class="fa-solid fa-lock text-amberlight-400"></i>
+          <span>تعديل الأسعار والباقات (المالك فقط)</span>
+        </button>
+      </div>
+
+      <!-- Dynamic Packages Grid -->
+      <div id="packagesGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+      <!-- Direct Booking Form (WhatsApp +20 101 396 8383 — Zero Email Fields) -->
+      <div id="booking" class="bg-darkroom-900 border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="font-serif italic text-lg text-amberlight-400">Instant WhatsApp Booking</span>
+            <h3 class="text-3xl sm:text-4xl font-black text-stone-50 leading-tight">
+              احجز جلستك أو تصوير الفستان الآن
+            </h3>
+            <p class="text-stone-300 text-sm leading-relaxed">
+              اختر نوع الجلسة، اكتب تفاصيل الفستان أو الستايلينج، والموقع، والتاريخ المطلوب، وسيتم فتح رسالة جاهزة مباشرة على واتساب الرقم <strong dir="ltr" class="text-amberlight-300 font-mono">+20 101 396 8383</strong>.
+            </p>
+            <div class="pt-3 border-t border-white/10 space-y-2.5 text-xs text-stone-300">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-check text-amberlight-400"></i>
+                <span>تنسيق الإضاءة ونوع الفستان أو اللوك قبل الجلسة</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-check text-amberlight-400"></i>
+                <span>صور عالية الجودة مع معالجة لونية احترافية</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <i class="fa-brands fa-whatsapp text-amberlight-400 text-sm"></i>
+                <span>تواصل مباشر عبر واتساب: <strong dir="ltr" class="font-mono">+20 101 396 8383</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <form id="bookingForm" class="lg:col-span-7 space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="shootTypeSelect" class="block text-xs font-extrabold text-stone-200 mb-1.5">
+                  نوع الجلسة / الباقة
+                </label>
+                <select
+                  id="shootTypeSelect"
+                  class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amberlight-400"
+                ></select>
+              </div>
+
+              <div>
+                <label for="shootLocationInput" class="block text-xs font-extrabold text-stone-200 mb-1.5">
+                  المكان / المدينة
+                </label>
+                <input
+                  id="shootLocationInput"
+                  type="text"
+                  required
+                  placeholder="مثال: استوديو، قاعة، فيلا، أو اسم المدينة..."
+                  class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-amberlight-400"
+                />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="clientNameInput" class="block text-xs font-extrabold text-stone-200 mb-1.5">
+                  الاسم
+                </label>
+                <input
+                  id="clientNameInput"
+                  type="text"
+                  required
+                  placeholder="اكتب اسمك"
+                  class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-amberlight-400"
+                />
+              </div>
+
+              <div>
+                <label for="shootDateInput" class="block text-xs font-extrabold text-stone-200 mb-1.5">
+                  التاريخ المفضل
+                </label>
+                <input
+                  id="shootDateInput"
+                  type="date"
+                  required
+                  class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amberlight-400"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="dressStylingNotesInput" class="block text-xs font-extrabold text-stone-200 mb-1.5">
+                تفاصيل الفستان أو الستايلينج والملاحظات
+              </label>
+              <textarea
+                id="dressStylingNotesInput"
+                rows="3"
+                placeholder="اذكر تفاصيل الفستان (اللون، الدانتيل، الذيل، الإكسسوارات) أو مود التصوير المطلوب..."
+                class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-amberlight-400"
+              ></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+              <div class="text-xs text-stone-400">
+                السعر التقديري للباقة: <span id="estimatedPriceLabel" class="font-mono font-bold text-amberlight-400 text-sm">$220</span>
+              </div>
+
+              <button
+                type="submit"
+                class="inline-flex items-center justify-center gap-2.5 bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 font-extrabold text-sm px-7 py-3.5 rounded-xl transition shadow-lg shadow-amberlight-500/20"
+              >
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>إرسال تفاصيل الحجز على واتساب</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. FOOTER (WHATSAPP ONLY — ZERO EMAILS — OWNER PIN LOCK BUTTON)      -->
+  <!-- ===================================================================== -->
+  <footer class="py-10 px-4 sm:px-6 lg:px-8 bg-darkroom-950">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+      <div class="text-center sm:text-right">
+        <span class="font-extrabold text-base text-stone-100">إسلام للتصوير الفوتوغرافي</span>
+        <span class="mx-2 text-stone-600">|</span>
+        <span class="font-serif italic text-sm text-amberlight-400/90">Islam Photography</span>
+      </div>
+
+      <a
+        href="https://wa.me/201013968383"
+        target="_blank"
+        rel="noopener"
+        dir="ltr"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-darkroom-900 border border-white/10 hover:border-amberlight-400/40 text-stone-100 font-mono font-semibold transition"
+      >
+        <i class="fa-brands fa-whatsapp text-amberlight-400 text-sm"></i>
+        <span>+20 101 396 8383</span>
+      </a>
+
+      <div class="flex items-center gap-3">
+        <span>© 2026 إسلام للتصوير الفوتوغرافي</span>
+        <button
+          type="button"
+          onclick="openOwnerEditor()"
+          title="لوحة تحكم المالك للأسعار والباقات"
+          class="w-8 h-8 rounded-lg bg-darkroom-900 hover:bg-darkroom-850 border border-white/10 hover:border-amberlight-400/40 text-stone-400 hover:text-amberlight-400 flex items-center justify-center transition"
+        >
+          <i id="ownerLockIcon" class="fa-solid fa-lock text-xs"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- FULL-SCREEN LIGHTBOX VIEWER (SHOT NOTES, LIGHTING & EXIF)            -->
+  <!-- ===================================================================== -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-3 sm:p-6 overflow-y-auto"
+    onclick="handleLightboxBackdrop(event)"
+  >
+    <div class="bg-darkroom-900 border border-white/15 rounded-3xl max-w-5xl w-full overflow-hidden shadow-2xl my-auto grid lg:grid-cols-12">
+      <!-- Image Canvas -->
+      <div class="lg:col-span-7 bg-darkroom-950 flex items-center justify-center p-3 sm:p-5 relative min-h-[290px] sm:min-h-[430px]">
+        <img
+          id="lightboxImg"
+          src=""
+          alt=""
+          class="max-h-[74vh] w-full object-contain rounded-2xl"
+        />
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          aria-label="إغلاق العارض"
+          class="lg:hidden absolute top-4 left-4 w-9 h-9 rounded-full bg-darkroom-900/90 border border-white/15 text-stone-200 flex items-center justify-center"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Details Panel -->
+      <div class="lg:col-span-5 p-6 sm:p-7 flex flex-col justify-between gap-6">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <span id="lightboxCategory" class="text-xs font-extrabold px-3 py-1 rounded-full bg-amberlight-500/15 text-amberlight-300 border border-amberlight-400/30"></span>
+            <button
+              type="button"
+              onclick="closeLightbox()"
+              aria-label="إغلاق العارض"
+              class="hidden lg:flex w-9 h-9 rounded-xl bg-darkroom-950 hover:bg-darkroom-850 border border-white/10 text-stone-400 hover:text-white items-center justify-center transition"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <h3 id="lightboxTitle" class="text-2xl sm:text-3xl font-black text-stone-50"></h3>
+
+          <div class="space-y-2 text-xs text-stone-300 pt-1">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-lightbulb text-amberlight-400"></i>
+              <span class="text-stone-400">توزيع الإضاءة:</span>
+              <span id="lightboxLighting" class="font-bold text-stone-100"></span>
+            </div>
+            <div dir="ltr" class="flex items-center gap-2 font-mono text-[11px] text-amberlight-300/90 bg-darkroom-950 border border-white/10 rounded-xl px-3 py-2">
+              <i class="fa-solid fa-camera text-amberlight-400"></i>
+              <span id="lightboxExif"></span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-white/10">
+            <div class="text-xs font-extrabold text-stone-300 mb-1.5">ملاحظات اللقطة والتفاصيل</div>
+            <p id="lightboxNotes" class="text-sm text-stone-300 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <button
+          id="lightboxBookBtn"
+          type="button"
+          class="w-full bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 font-extrabold text-sm py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-amberlight-500/20"
+        >
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>احجز جلسة بنفس الستايل عبر واتساب</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- OWNER PIN MODAL (DEFAULT PIN: 2026)                                   -->
+  <!-- ===================================================================== -->
+  <div id="ownerPinModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
+    <div class="bg-darkroom-900 border border-amberlight-500/40 rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-amberlight-500/15 text-amberlight-400 flex items-center justify-center">
+            <i class="fa-solid fa-key"></i>
+          </span>
+          <h3 class="text-lg font-extrabold text-stone-50">دخول المالك</h3>
+        </div>
+        <button type="button" onclick="closeOwnerPinModal()" class="text-stone-400 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <p class="text-xs text-stone-300 leading-relaxed">
+        أدخل رمز PIN الخاص بالمالك لتعديل عناوين الباقات، الأسعار، والمميزات، أو تغيير رمز PIN. الزوار يمكنهم فقط مشاهدة الباقات والحجز عبر واتساب.
+      </p>
+
+      <form id="ownerPinForm" class="space-y-3">
+        <input
+          id="ownerPinInput"
+          type="password"
+          inputmode="numeric"
+          maxlength="10"
+          required
+          placeholder="رمز PIN (الافتراضي: 2026)"
+          class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-4 py-3 text-center font-mono text-lg tracking-[0.35em] text-amberlight-400 focus:outline-none focus:border-amberlight-400"
+        />
+        <p id="ownerPinError" class="hidden text-xs font-bold text-rose-400 text-center">
+          رمز PIN غير صحيح، حاول مرة أخرى.
+        </p>
+        <button type="submit" class="w-full bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 font-extrabold text-sm py-3 rounded-xl transition">
+          فتح لوحة تعديل الباقات
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- OWNER PACKAGES & PRICING EDITOR MODAL                                 -->
+  <!-- ===================================================================== -->
+  <div id="ownerEditorModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-3 sm:p-6 overflow-y-auto">
+    <div class="bg-darkroom-900 border border-amberlight-500/40 rounded-3xl max-w-3xl w-full p-5 sm:p-7 shadow-2xl my-auto max-h-[90vh] overflow-y-auto space-y-6">
+      <div class="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
+        <div>
+          <span class="font-mono text-[11px] text-amberlight-400">OWNER PRIVILEGES ACTIVE</span>
+          <h3 class="text-xl sm:text-2xl font-black text-stone-50">تعديل الباقات والأسعار والمميزات</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="lockOwnerMode()" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-rose-500/20 text-stone-300 hover:text-rose-300 border border-white/10 text-xs font-bold transition">
+            قفل الوضع
+          </button>
+          <button type="button" onclick="closeOwnerEditor()" class="w-9 h-9 rounded-xl bg-darkroom-950 hover:bg-darkroom-850 border border-white/10 text-stone-300 flex items-center justify-center">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="ownerSavedBanner" class="hidden rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 px-4 py-2.5 text-xs font-bold">
+        تم حفظ التعديلات وتحديث الباقات والأسعار في الموقع.
+      </div>
+
+      <div id="ownerPackagesList" class="space-y-4"></div>
+
+      <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="w-full sm:w-48">
+          <label for="ownerPinChangeInput" class="block text-xs font-bold text-stone-300 mb-1">تغيير رمز PIN للمالك</label>
+          <input
+            id="ownerPinChangeInput"
+            type="text"
+            maxlength="10"
+            class="w-full rounded-xl bg-darkroom-950 border border-white/15 px-3 py-2 font-mono text-sm text-amberlight-400"
+          />
+        </div>
+
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" onclick="resetPackagesDefault()" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-stone-300 transition">
+            استعادة الافتراضي
+          </button>
+          <button type="button" onclick="savePackagesChanges()" class="px-6 py-2.5 rounded-xl bg-amberlight-500 hover:bg-amberlight-400 text-darkroom-950 text-xs sm:text-sm font-extrabold transition shadow-lg shadow-amberlight-500/20">
+            حفظ التغييرات
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    const WHATSAPP_PHONE = "201013968383";
+    const STORAGE_KEY = "islam_photography_ar_v1";
+
+    // Curated photography works featuring Bridal & Couture Dresses + all requested genres
+    const PORTFOLIO_ITEMS = [
+      {
+        id: "dress-1",
+        title: "فستان كوتور بدانتيل فرنسي وذيل منساب",
+        category: "الفساتين والزفاف",
+        lighting: "سوفت بوكس كبير بزاوية 45° + إضاءة خلفية ناعمة لإبراز التول",
+        exif: "50mm • f/1.6 • 1/400s • ISO 160",
+        aspectClass: "aspect-[4/5]",
+        image: "https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=1200&q=80",
+        notes: "تركيز دقيق على تطريز الدانتيل وانسيابية القماش من الصدر حتى نهاية الذيل الطويل بأسلوب تحريري هادئ."
+      },
+      {
+        id: "dress-2",
+        title: "تفاصيل الفستان وتجهيز ما قبل الحفل",
+        category: "الفساتين والزفاف",
+        lighting: "ضوء نافذة طبيعي دافئ + عاكس أبيض أسفل الفستان",
+        exif: "85mm • f/1.8 • 1/320s • ISO 200",
+        aspectClass: "aspect-[4/3]",
+        image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+        notes: "لقطة سردية تبرز أناقة الفستان المعلق وتفاصيل الكسرات والأزرار في أجواء راقية قبل لحظة الظهور."
+      },
+      {
+        id: "dress-3",
+        title: "جلسة فستان زفاف وإديتوريال خارجي",
+        category: "الفساتين والزفاف",
+        lighting: "إضاءة الغروب الذهبية + فلاش تعبئة خفيف متوازن",
+        exif: "35mm • f/2.0 • 1/640s • ISO 125",
+        aspectClass: "aspect-[4/3]",
+        image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+        notes: "تصوير حركة الفستان في الهواء الطلق مع الحفاظ على صفاء درجات الأبيض وتفاصيل النسيج."
+      },
+      {
+        id: "fashion-1",
+        title: "إطلالة فاشون وإديتوريال بستايل جريء",
+        category: "فاشون وإديتوريال",
+        lighting: "إضاءة ستوديو متباينة (High Contrast) مع ظلال محددة",
+        exif: "50mm • f/2.2 • 1/500s • ISO 160",
+        aspectClass: "aspect-[4/5]",
+        image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=80",
+        notes: "إبراز قصة الأزياء والستايلينج وقوام الخامات بأسلوب مناسب للوك بوك والمجلات."
+      },
+      {
+        id: "fashion-2",
+        title: "لوك بوك أزياء وعرض تفصيلي للخامات",
+        category: "فاشون وإديتوريال",
+        lighting: "بيوتي ديش أمامي + إضاءة حافة تفصل الكتف عن الخلفية",
+        exif: "70mm • f/2.8 • 1/400s • ISO 160",
+        aspectClass: "aspect-[4/3]",
+        image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+        notes: "إظهار التناسق بين القطع الملبسية والإكسسوارات بألوان متوازنة ودقيقة."
+      },
+      {
+        id: "portrait-1",
+        title: "بورتريه بإضاءة ناعمة وتدرج لوني هادئ",
+        category: "بورتريه وكرياتف",
+        lighting: "إضاءة جانبية منتشرة (Clamshell / Soft Diffused)",
+        exif: "85mm • f/1.4 • 1/320s • ISO 200",
+        aspectClass: "aspect-[4/5]",
+        image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80",
+        notes: "التركيز على تعابير الوجه والنظرة مع انتقال ناعم بين الإضاءة والظلال."
+      },
+      {
+        id: "portrait-2",
+        title: "بورتريه كرياتف بظلال درامية",
+        category: "بورتريه وكرياتف",
+        lighting: "إضاءة موجهة من زاوية حادة مع خلفية داكنة",
+        exif: "50mm • f/1.4 • 1/250s • ISO 320",
+        aspectClass: "aspect-[4/5]",
+        image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1200&q=80",
+        notes: "تكوين فني يجمع بين العمق والهدوء لإبراز الشخصية بأسلوب بصري مميز."
+      },
+      {
+        id: "events-1",
+        title: "جلسة مناسبات وتغطية لحظات الاحتفال",
+        category: "مناسبات وجلسات",
+        lighting: "إضاءة محيطية دافئة + إضاءة موجهة مريحة للعين",
+        exif: "35mm • f/1.8 • 1/200s • ISO 500",
+        aspectClass: "aspect-[4/3]",
+        image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80",
+        notes: "التقاط المشاعر الحقيقية وتفاصيل الديكور والضيوف دون إفساد أجواء المناسبة."
+      },
+      {
+        id: "events-2",
+        title: "جلسة خطوبة وتصوير خاص",
+        category: "مناسبات وجلسات",
+        lighting: "ضوء نهار طبيعي مع لمسة إضاءة ناعمة في الظل",
+        exif: "50mm • f/1.6 • 1/500s • ISO 160",
+        aspectClass: "aspect-[4/3]",
+        image: "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80",
+        notes: "لقطات عفوية أنيقة توثق التفاصيل والانسجام في جلسات الخطوبة والاحتفالات الخاصة."
+      }
+    ];
+
+    // Default packages editable exclusively by the Owner via PIN (default: 2026)
+    const DEFAULT_DATA = {
+      ownerPin: "2026",
+      packages: [
+        {
+          id: "pkg_dresses",
+          title: "باقة تصوير الفساتين والكوتور",
+          price: 220,
+          subtitle: "فساتين زفاف • سهرة • لوك بوك",
+          deliverables: "إبراز تفاصيل الدانتيل والذيل • 30 صورة معدّلة عالية الجودة • تنسيق الإضاءة والوضعيات"
+        },
+        {
+          id: "pkg_fashion",
+          title: "باقة فاشون وإديتوريال",
+          price: 260,
+          subtitle: "أزياء • براندات • ستايلينج",
+          deliverables: "عدة إطلالات وأطقم • إضاءة استوديو أو خارجية • 35 صورة مختارة ومعالجة لونياً"
+        },
+        {
+          id: "pkg_portrait",
+          title: "باقة بورتريه وكرياتف",
+          price: 150,
+          subtitle: "جلسة فردية • إبداعية",
+          deliverables: "إضاءة فنية متنوعة • توجيه كامل أمام الكاميرا • 20 صورة عالية الدقة"
+        },
+        {
+          id: "pkg_events",
+          title: "باقة مناسبات وجلسات خاصة",
+          price: 320,
+          subtitle: "خطوبة • تخرج • مناسبات",
+          deliverables: "تغطية اللحظات والتفاصيل • صور فردية وجماعية • تسليم منظم وسريع"
+        }
+      ]
+    };
+
+    function loadAppState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.packages) && parsed.packages.length > 0) {
+            return {
+              ownerPin: parsed.ownerPin || DEFAULT_DATA.ownerPin,
+              packages: parsed.packages
+            };
+          }
+        }
+      } catch (err) {
+        // Fallback if localStorage is restricted
+      }
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    let appState = loadAppState();
+    let currentFilter = "الكل";
+    let ownerUnlocked = false;
+
+    function buildWhatsAppLink(lines) {
+      const message = lines.filter(Boolean).join("\n");
+      return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+    }
+
+    // -----------------------------------------------------------------------
+    // PORTFOLIO GALLERY & CATEGORY FILTERING
+    // -----------------------------------------------------------------------
+    function renderPortfolio() {
+      const grid = document.getElementById("portfolioGrid");
+      const list = currentFilter === "الكل"
+        ? PORTFOLIO_ITEMS
+        : PORTFOLIO_ITEMS.filter((item) => item.category === currentFilter);
+
+      grid.innerHTML = list.map((item) => `
+        <article
+          onclick="openLightbox('${item.id}')"
+          class="work-card frame-reveal group cursor-pointer bg-darkroom-900 border border-white/10 hover:border-amberlight-400/50 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between"
+        >
+          <div class="relative ${item.aspectClass} w-full overflow-hidden bg-darkroom-950">
+            <img
+              src="${item.image}"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x700/0e0f13/e59f24?text=Islam+Photography';"
+              alt="${item.title}"
+              loading="lazy"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-darkroom-950/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition"></div>
+            <span class="absolute top-3 right-3 text-xs font-extrabold px-3 py-1 rounded-full bg-darkroom-950/85 text-amberlight-300 border border-white/10 backdrop-blur-md">
+              ${item.category}
+            </span>
+            <span class="absolute bottom-3 left-3 w-9 h-9 rounded-xl bg-darkroom-950/85 text-amberlight-400 border border-white/15 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+              <i class="fa-solid fa-expand text-xs"></i>
+            </span>
+          </div>
+
+          <div class="p-5 space-y-2">
+            <h3 class="text-lg sm:text-xl font-extrabold text-stone-50 group-hover:text-amberlight-300 transition">
+              ${item.title}
+            </h3>
+            <p class="text-xs text-stone-400 line-clamp-2 leading-relaxed">
+              ${item.lighting}
+            </p>
+            <div dir="ltr" class="pt-1 font-mono text-[11px] text-amberlight-400/85">
+              ${item.exif}
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function applyFilter(filterName) {
+      currentFilter = filterName;
+      document.querySelectorAll(".filter-tab").forEach((btn) => {
+        const active = btn.getAttribute("data-filter") === filterName;
+        btn.classList.toggle("bg-amberlight-500", active);
+        btn.classList.toggle("text-darkroom-950", active);
+        btn.classList.toggle("font-extrabold", active);
+        btn.classList.toggle("bg-darkroom-900", !active);
+        btn.classList.toggle("text-stone-300", !active);
+        btn.classList.toggle("font-bold", !active);
+      });
+      renderPortfolio();
+    }
+
+    window.jumpToCategory = function (filterName) {
+      applyFilter(filterName);
+      document.getElementById("portfolio").scrollIntoView({ behavior: "smooth" });
+    };
+
+    document.querySelectorAll(".filter-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyFilter(btn.getAttribute("data-filter"));
+      });
+    });
+
+    // -----------------------------------------------------------------------
+    // FULL-SCREEN LIGHTBOX VIEWER
+    // -----------------------------------------------------------------------
+    window.openLightbox = function (itemId) {
+      const work = PORTFOLIO_ITEMS.find((p) => p.id === itemId);
+      if (!work) return;
+
+      const img = document.getElementById("lightboxImg");
+      img.src = work.image;
+      img.alt = work.title;
+      img.onerror = function () {
+        this.onerror = null;
+        this.src = "https://placehold.co/1000x750/0e0f13/e59f24?text=Islam+Photography";
+      };
+
+      document.getElementById("lightboxCategory").textContent = work.category;
+      document.getElementById("lightboxTitle").textContent = work.title;
+      document.getElementById("lightboxLighting").textContent = work.lighting;
+      document.getElementById("lightboxExif").textContent = work.exif;
+      document.getElementById("lightboxNotes").textContent = work.notes;
+
+      document.getElementById("lightboxBookBtn").onclick = function () {
+        const url = buildWhatsAppLink([
+          "مرحباً إسلام للتصوير الفوتوغرافي (Islam Photography)،",
+          "أرغب في حجز جلسة مشابهة لهذه اللقطة:",
+          `• القسم: ${work.category}`,
+          `• اللقطة المرجعية: ${work.title}`,
+          `• الإضاءة / الستايل: ${work.lighting}`
+        ]);
+        window.open(url, "_blank", "noopener");
+      };
+
+      const modal = document.getElementById("lightboxModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
+    window.closeLightbox = function () {
+      const modal = document.getElementById("lightboxModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    };
+
+    window.handleLightboxBackdrop = function (e) {
+      if (e.target.id === "lightboxModal") closeLightbox();
+    };
+
+    // -----------------------------------------------------------------------
+    // PACKAGES & WHATSAPP BOOKING FORM
+    // -----------------------------------------------------------------------
+    function renderPackages() {
+      const grid = document.getElementById("packagesGrid");
+      const select = document.getElementById("shootTypeSelect");
+      const prevSelected = select.value;
+
+      grid.innerHTML = appState.packages.map((pkg) => `
+        <article class="bg-darkroom-950 border border-white/10 hover:border-amberlight-400/45 rounded-2xl p-6 flex flex-col justify-between gap-5 shadow-lg transition">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-stone-400">${pkg.subtitle}</span>
+              <span class="font-mono text-2xl font-extrabold text-amberlight-400">$${pkg.price}</span>
+            </div>
+            <h3 class="text-xl font-extrabold text-stone-50">${pkg.title}</h3>
+            <p class="text-xs text-stone-300 leading-relaxed">${pkg.deliverables}</p>
+          </div>
+          <button
+            type="button"
+            onclick="selectPackage('${pkg.id}')"
+            class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-amberlight-500 text-stone-100 hover:text-darkroom-950 border border-white/10 hover:border-amberlight-500 font-extrabold text-xs transition"
+          >
+            اختيار الباقة والحجز
+          </button>
+        </article>
+      `).join("");
+
+      select.innerHTML = appState.packages
+        .map((pkg) => `<option value="${pkg.id}">${pkg.title} ($${pkg.price})</option>`)
+        .join("");
+
+      if (prevSelected && appState.packages.some((p) => p.id === prevSelected)) {
+        select.value = prevSelected;
+      }
+      updatePricePreview();
+    }
+
+    function updatePricePreview() {
+      const id = document.getElementById("shootTypeSelect").value;
+      const pkg = appState.packages.find((p) => p.id === id) || appState.packages[0];
+      document.getElementById("estimatedPriceLabel").textContent = pkg ? `$${pkg.price}` : "$220";
+    }
+
+    window.selectPackage = function (pkgId) {
+      document.getElementById("shootTypeSelect").value = pkgId;
+      updatePricePreview();
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.quickBookGenre = function (genreName) {
+      const matched = appState.packages.find((p) =>
+        genreName.includes("فساتين") ? p.id === "pkg_dresses" : false
+      );
+      if (matched) {
+        document.getElementById("shootTypeSelect").value = matched.id;
+        updatePricePreview();
+      }
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    };
+
+    document.getElementById("shootTypeSelect").addEventListener("change", updatePricePreview);
+
+    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const pkgId = document.getElementById("shootTypeSelect").value;
+      const pkg = appState.packages.find((p) => p.id === pkgId) || appState.packages[0];
+      const location = document.getElementById("shootLocationInput").value.trim();
+      const name = document.getElementById("clientNameInput").value.trim();
+      const date = document.getElementById("shootDateInput").value;
+      const dressNotes = document.getElementById("dressStylingNotesInput").value.trim();
+
+      const url = buildWhatsAppLink([
+        "مرحباً إسلام للتصوير الفوتوغرافي (Islam Photography)،",
+        "أود حجز جلسة تصوير بالتفاصيل التالية:",
+        `• الاسم: ${name}`,
+        `• نوع الجلسة / الباقة: ${pkg ? `${pkg.title} ($${pkg.price})` : "جلسة تصوير"}`,
+        `• المكان / المدينة: ${location}`,
+        `• التاريخ المفضل: ${date}`,
+        dressNotes ? `• تفاصيل الفستان / الستايلينج والملاحظات: ${dressNotes}` : null
+      ]);
+
+      window.open(url, "_blank", "noopener");
+    });
+
+    // -----------------------------------------------------------------------
+    // PIN-PROTECTED OWNER EDITOR (DEFAULT PIN: 2026)
+    // -----------------------------------------------------------------------
+    window.openOwnerEditor = function () {
+      if (!ownerUnlocked) {
+        document.getElementById("ownerPinInput").value = "";
+        document.getElementById("ownerPinError").classList.add("hidden");
+        const pinModal = document.getElementById("ownerPinModal");
+        pinModal.classList.remove("hidden");
+        pinModal.classList.add("flex");
+        setTimeout(() => document.getElementById("ownerPinInput").focus(), 50);
+        return;
+      }
+
+      document.getElementById("ownerSavedBanner").classList.add("hidden");
+      document.getElementById("ownerPinChangeInput").value = appState.ownerPin;
+
+      const list = document.getElementById("ownerPackagesList");
+      list.innerHTML = appState.packages.map((pkg, idx) => `
+        <div class="bg-darkroom-950 border border-white/10 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between text-xs font-bold text-amberlight-400">
+            <span>الباقة رقم ${idx + 1}</span>
+            <span class="font-mono text-[11px] text-stone-400">${pkg.id}</span>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-[11px] text-stone-400 mb-1">اسم الباقة</label>
+              <input
+                type="text"
+                data-field="title"
+                data-idx="${idx}"
+                value="${pkg.title.replace(/"/g, "&quot;")}"
+                class="w-full rounded-xl bg-darkroom-900 border border-white/15 px-3 py-2 text-xs sm:text-sm font-bold text-stone-100"
+              />
+            </div>
+            <div>
+              <label class="block text-[11px] text-stone-400 mb-1">السعر ($)</label>
+              <input
+                type="number"
+                min="0"
+                step="1"
+                data-field="price"
+                data-idx="${idx}"
+                value="${pkg.price}"
+                class="w-full rounded-xl bg-darkroom-900 border border-white/15 px-3 py-2 font-mono text-xs sm:text-sm font-bold text-amberlight-400"
+              />
+            </div>
+            <div>
+              <label class="block text-[11px] text-stone-400 mb-1">تصنيف مختصر</label>
+              <input
+                type="text"
+                data-field="subtitle"
+                data-idx="${idx}"
+                value="${pkg.subtitle.replace(/"/g, "&quot;")}"
+                class="w-full rounded-xl bg-darkroom-900 border border-white/15 px-3 py-2 text-xs sm:text-sm text-stone-200"
+              />
+            </div>
+          </div>
+          <div>
+            <label class="block text-[11px] text-stone-400 mb-1">المميزات وما تشمله الباقة</label>
+            <input
+              type="text"
+              data-field="deliverables"
+              data-idx="${idx}"
+              value="${pkg.deliverables.replace(/"/g, "&quot;")}"
+              class="w-full rounded-xl bg-darkroom-900 border border-white/15 px-3 py-2 text-xs text-stone-300"
+            />
+          </div>
+        </div>
+      `).join("");
+
+      const editorModal = document.getElementById("ownerEditorModal");
+      editorModal.classList.remove("hidden");
+      editorModal.classList.add("flex");
+    };
+
+    window.closeOwnerPinModal = function () {
+      const m = document.getElementById("ownerPinModal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    };
+
+    window.closeOwnerEditor = function () {
+      const m = document.getElementById("ownerEditorModal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    };
+
+    window.lockOwnerMode = function () {
+      ownerUnlocked = false;
+      document.getElementById("ownerLockIcon").className = "fa-solid fa-lock text-xs";
+      document.getElementById("ownerActivePill").classList.add("hidden");
+      document.getElementById("ownerActivePill").classList.remove("inline-flex");
+      closeOwnerEditor();
+    };
+
+    document.getElementById("ownerPinForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const pinVal = document.getElementById("ownerPinInput").value.trim();
+      if (pinVal === appState.ownerPin) {
+        ownerUnlocked = true;
+        document.getElementById("ownerLockIcon").className = "fa-solid fa-lock-open text-xs text-amberlight-400";
+        const pill = document.getElementById("ownerActivePill");
+        pill.classList.remove("hidden");
+        pill.classList.add("inline-flex");
+        closeOwnerPinModal();
+        openOwnerEditor();
+      } else {
+        document.getElementById("ownerPinError").classList.remove("hidden");
+      }
+    });
+
+    window.savePackagesChanges = function () {
+      if (!ownerUnlocked) return;
+      const nextPackages = appState.packages.map((p) => ({ ...p }));
+
+      document.querySelectorAll("[data-field]").forEach((el) => {
+        const idx = Number(el.getAttribute("data-idx"));
+        const field = el.getAttribute("data-field");
+        if (!nextPackages[idx]) return;
+        if (field === "price") {
+          nextPackages[idx].price = Math.max(0, Number(el.value) || 0);
+        } else {
+          nextPackages[idx][field] = el.value.trim();
+        }
+      });
+
+      const updatedPin = document.getElementById("ownerPinChangeInput").value.trim();
+      if (updatedPin.length >= 4) {
+        appState.ownerPin = updatedPin;
+      }
+
+      appState.packages = nextPackages;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (err) {
+        // Ignore storage errors
+      }
+
+      renderPackages();
+      document.getElementById("ownerSavedBanner").classList.remove("hidden");
+    };
+
+    window.resetPackagesDefault = function () {
+      if (!ownerUnlocked) return;
+      appState = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (err) {
+        // Ignore storage errors
+      }
+      renderPackages();
+      openOwnerEditor();
+      document.getElementById("ownerSavedBanner").classList.remove("hidden");
+    };
+
+    // Default date to tomorrow
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    document.getElementById("shootDateInput").value = tomorrow.toISOString().split("T")[0];
+
+    // Initial render
+    renderPortfolio();
+    renderPackages();
+  </script>
+</body>
+</html>
